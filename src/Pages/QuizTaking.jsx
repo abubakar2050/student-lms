@@ -62,7 +62,8 @@ const QuizTaking = () => {
   const checkUserAttempts = async () => {
     try {
       // Get user's previous attempts for this quiz
-      const response = await fetch(`https://lms-backend-gold-five.vercel.app/api/quiz-results/quiz/${quizId}`, {
+      const apiBase = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+      const response = await fetch(`${apiBase}/quiz-results/quiz/${quizId}`, {
         headers: {
           'Authorization': `Bearer ${localStorage.getItem('userToken') || localStorage.getItem('adminToken')}`,
           'Content-Type': 'application/json'
