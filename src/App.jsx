@@ -63,7 +63,7 @@ import IssueManagement from "./Pages/Admin/IssueManagement";
 // ─── Cache-bust on new deployment ───────────────────────────────────────────
 // Change this string whenever you deploy a new build that requires users to
 // log in fresh (e.g. use the current date/time or a build number).
-const APP_VERSION = '2026-07-03-v3';
+const APP_VERSION = '2026-12-14-backend-iota-pink';
 
 (async () => {
   const stored = localStorage.getItem('app_version');
